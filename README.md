@@ -1,6 +1,6 @@
 # Code Analyzer Agent
 
-A Python-based KI agent that analyzes C code and generates 
+A Python-based AI-agent that analyzes C code and generates 
 unit test suggestions using a local LLM.
 
 Designed for safety-critical environments (aviation, automotive) 
@@ -35,3 +35,12 @@ ensuring no code is sent to external APIs.
 
 Python, LM Studio, CrewAI
 # code-analyzer-agent
+<img width="1217" height="182" alt="image" src="https://github.com/user-attachments/assets/7d46ec03-9abe-4a9f-b4c0-63969e2a52bd" />
+<img width="1211" height="357" alt="image" src="https://github.com/user-attachments/assets/3bd0a619-dd76-4a4d-b787-5e893527071b" />
+<img width="1213" height="337" alt="image" src="https://github.com/user-attachments/assets/a0e68673-1fb4-41a8-a590-1f9c92df7b76" />
+<img width="729" height="802" alt="image" src="https://github.com/user-attachments/assets/64a2d8e6-0f00-4da1-9913-0c653f4035c1" />
+<img width="731" height="221" alt="image" src="https://github.com/user-attachments/assets/e69f46aa-9390-43c6-b280-1456c10170a3" />
+
+
+
+
