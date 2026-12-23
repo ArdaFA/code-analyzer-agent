@@ -4,7 +4,7 @@ A Python-based AI-agent that analyzes C code and generates
 unit test suggestions using a local LLM.
 
 Designed for safety-critical environments (aviation, automotive) 
-where source code must not leave the local machine.
+where source code must stay the local machine.
 
 ## How it works
 
